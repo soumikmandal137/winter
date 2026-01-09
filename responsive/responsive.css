@@ -1,0 +1,148 @@
+@media screen and (max-width: 1024px) {
+  .banner .container .row .col100 .text p {
+  font-size: 18px;
+  color: #000000;
+  font-weight: bold;
+  padding-top: 50px;
+  padding-left: 300px;
+  padding-right: 300px;
+}
+}
+@media screen and (max-width: 992px) {
+  /* ===================== hamburger ===================== */
+  .navbar .container .hamburger {
+    display: inline;
+    color: #ffffff;
+  }
+
+  .navbar .container .nav-menu ul {
+    display: block;
+    position: absolute;
+    top: 100px;
+    background: linear-gradient(rgb(222, 235, 224), rgb(178, 179, 178));
+    width: 100%;
+    height: 250px;
+    left: 0;
+    text-align: center;
+    z-index: 100;
+  }
+
+  .navbar .container .nav-menu ul li {
+    padding: 15px 0;
+  }
+
+  .navbar .container .nav-menu ul li a {
+    font-size: 16px;
+  }
+
+  .banner .container .row .col100 .text p {
+  font-size: 18px;
+  color: #000000;
+  font-weight: bold;
+  padding-top: 50px;
+  padding-left: 200px;
+  padding-right: 200px;
+}
+.banner .container .row .col100 .text h1 {
+  font-size: 50px;
+  padding-top: 100px;
+  color: #000000;
+  text-transform: capitalize;
+}
+
+}
+@media screen and (max-width: 768px) {
+    .banner .container .row .col100 .text p {
+  font-size: 18px;
+  color: #000000;
+  font-weight: bold;
+  padding-top: 50px;
+  padding-left: 150px;
+  padding-right: 150px;
+}
+.banner .container .row .col100 .text h1 {
+  font-size: 45px;
+  padding-top: 100px;
+  color: #000000;
+  text-transform: capitalize;
+}
+.feature .container .row .col33{
+  max-width: 50%;
+  flex:  0 0 50%;
+}
+
+.getintouch .container .row .col50{
+  max-width: 100%;
+  flex: 0 0 100%;
+  margin-bottom: 20px;
+}
+
+.footer .container .row .col25{
+  max-width: 33.33%;
+  flex: 0 0 33.33%;
+}
+
+}
+
+
+@media screen and (max-width: 576px) {
+    .banner .container .row .col100 .text p {
+  font-size: 18px;
+  color: #000000;
+  font-weight: bold;
+  padding-top: 50px;
+  padding-left: 50px;
+  padding-right: 50px;
+}
+
+.banner .container .row .col100 .text h1 {
+  font-size: 40px;
+  padding-top: 100px;
+  color: #000000;
+  text-transform: capitalize;
+}
+
+.feature .container .row .col33{
+  max-width: 100%;
+  flex:  0 0 100%;
+}
+
+.getintouch .container .row .col50{
+  max-width: 100%;
+  flex: 0 0 100%;
+  margin-bottom: 20px;
+}
+
+.footer .container .row .col25{
+  max-width: 50%;
+  flex: 0 0 50%;
+  margin-bottom: 10px;
+}
+
+}
+
+@media screen and (max-width:350px){
+  .banner .container .row .col100 .text h1 {
+  font-size: 35px;
+  padding-top: 100px;
+  color: #000000;
+  text-transform: capitalize;
+}
+
+    .banner .container .row .col100 .text p {
+  font-size: 18px;
+  color: #000000;
+  font-weight: bold;
+  padding-top: 50px;
+  padding-left: 0px;
+  padding-right: 0px;
+}
+
+.footer .container .row .col25{
+  max-width: 100%;
+  flex: 0 0 100%;
+  /* text-align: center; */
+  margin-bottom: 10px;
+}
+
+}
